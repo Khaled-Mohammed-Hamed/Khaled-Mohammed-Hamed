@@ -1,16 +1,10 @@
-# Data analysis in 19 days: SQL, Tableau and Python projects
+# Khaled Hamed, data analyst
 
-In December 2026 I followed a 19-day plan to learn data analysis. This page collects the projects from it. Each one has its own repository with the code, the results and what the data cannot say.
+I answer business questions from raw data with SQL, Tableau, Python and Excel. Before that I worked for more than five years in IT support and software testing, so I check the data before I trust a number. I live in the United Arab Emirates.
+
+These are practice projects on public data. Each has its own repository with the code, the results and what the data cannot say.
 
 ## Projects
-
-### [Olist e-commerce: orders, delivery and reviews](https://github.com/Khaled-Mohammmed-Hamed/olist-ecommerce-sql)
-
-Five business questions on 99,441 orders from a Brazilian marketplace, answered in PostgreSQL. Late orders average 2.26 stars and on-time orders 4.28.
-
-[Dashboard on Tableau Public](https://public.tableau.com/app/profile/khaled.hamed3036/viz/OlistSalesandDeliveryDashboard_17982064741140/OlistDashboard) · [SQL files](https://github.com/Khaled-Mohammmed-Hamed/olist-ecommerce-sql/tree/main/sql)
-
-[![Olist dashboard with revenue, orders, late delivery rate and delivery days](https://raw.githubusercontent.com/Khaled-Mohammmed-Hamed/olist-ecommerce-sql/main/images/dashboard.png)](https://github.com/Khaled-Mohammmed-Hamed/olist-ecommerce-sql)
 
 ### [IT incident analysis](https://github.com/Khaled-Mohammmed-Hamed/it-incident-analysis)
 
@@ -20,16 +14,24 @@ Which support tickets take longest to solve? 24,918 incidents, analysed with pan
 
 [![IT incident dashboard with the median days to solve for each priority](https://raw.githubusercontent.com/Khaled-Mohammmed-Hamed/it-incident-analysis/main/images/dashboard.png)](https://github.com/Khaled-Mohammmed-Hamed/it-incident-analysis)
 
-## What the plan covered
+### [Olist e-commerce: orders, delivery and reviews](https://github.com/Khaled-Mohammmed-Hamed/olist-ecommerce-sql)
 
-| Tool | Topics |
+Five business questions on 99,441 orders from a Brazilian marketplace, answered in PostgreSQL. Late orders average 2.26 stars and on-time orders 4.28.
+
+[Dashboard on Tableau Public](https://public.tableau.com/app/profile/khaled.hamed3036/viz/OlistSalesandDeliveryDashboard_17982064741140/OlistDashboard) · [SQL files](https://github.com/Khaled-Mohammmed-Hamed/olist-ecommerce-sql/tree/main/sql)
+
+[![Olist dashboard with revenue, orders, late delivery rate and delivery days](https://raw.githubusercontent.com/Khaled-Mohammmed-Hamed/olist-ecommerce-sql/main/images/dashboard.png)](https://github.com/Khaled-Mohammmed-Hamed/olist-ecommerce-sql)
+
+## Tools
+
+| Tool | What I use it for |
 |---|---|
-| Excel | Data cleaning, SUMIFS and COUNTIFS, PivotTables |
-| SQL (PostgreSQL) | Filtering, GROUP BY and HAVING, CASE WHEN, joins, CTEs, window functions |
-| Tableau | Calculated fields, LOD expressions, parameters, dashboards, Tableau Public |
+| SQL (PostgreSQL) | Joins, CTEs, window functions, CASE WHEN, GROUP BY and HAVING |
+| Tableau | Dashboards, calculated fields, LOD expressions, parameters |
 | Python | pandas: cleaning, merging, grouping and charts |
+| Excel | Data cleaning, PivotTables, SUMIFS and COUNTIFS |
 | Statistics | Confidence intervals, A/B tests, p-values |
 
----
+## Contact
 
-**Author:** Khaled Hamed ([LinkedIn](https://www.linkedin.com/in/khaled--hamed/))
+[LinkedIn](https://www.linkedin.com/in/khaled--hamed/) · [Tableau Public](https://public.tableau.com/app/profile/khaled.hamed3036)
