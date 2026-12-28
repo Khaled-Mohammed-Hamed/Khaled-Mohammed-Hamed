@@ -6,6 +6,14 @@ These are practice projects on public data. Each has its own repository with the
 
 ## Projects
 
+### [What should a data analyst in the UAE learn next?](https://github.com/Khaled-Mohammed-Hamed/uae-data-analyst-tools)
+
+787,686 job ads from 2023, cleaned in SQL Server and checked with pandas. SQL, Excel, Python and Tableau cover 19% of the Data Analyst ads in the UAE completely. With Power BI it is 28%, and with R after it 35%.
+
+[Try it with your own tools](https://khaled-mohammed-hamed.github.io/uae-data-analyst-tools/) · [SQL files](https://github.com/Khaled-Mohammed-Hamed/uae-data-analyst-tools/tree/main/sql) · [Power BI report](https://github.com/Khaled-Mohammed-Hamed/uae-data-analyst-tools/tree/main/powerbi)
+
+[![The page: tick the tools you know and see which tool would add the most ads](https://raw.githubusercontent.com/Khaled-Mohammed-Hamed/uae-data-analyst-tools/main/images/page.png)](https://khaled-mohammed-hamed.github.io/uae-data-analyst-tools/)
+
 ### [IT incident analysis](https://github.com/Khaled-Mohammed-Hamed/it-incident-analysis)
 
 Which support tickets take longest to solve? 24,918 incidents, analysed with pandas. The Critical ones are the slowest, with a median of 3.3 days against 0.9 for Moderate.
@@ -26,7 +34,7 @@ Five business questions on 99,441 orders from a Brazilian marketplace, answered 
 
 | Tool | What I use it for |
 |---|---|
-| SQL (PostgreSQL) | Joins, CTEs, window functions, CASE WHEN, GROUP BY and HAVING |
+| SQL (PostgreSQL, SQL Server) | Joins, CTEs, window functions, CASE WHEN, GROUP BY and HAVING |
 | Tableau | Dashboards, calculated fields, LOD expressions, parameters |
 | Python | pandas: cleaning, merging, grouping and charts |
 | Excel | Data cleaning, PivotTables, SUMIFS and COUNTIFS |
