@@ -14,6 +14,14 @@ These are practice projects on public data. Each has its own repository with the
 
 [![The page: tick the tools you know and see which tool would add the most ads](https://raw.githubusercontent.com/Khaled-Mohammed-Hamed/uae-data-analyst-tools/main/images/page.png)](https://khaled-mohammed-hamed.github.io/uae-data-analyst-tools/)
 
+### [How much of what a shop sells is cancelled again?](https://github.com/Khaled-Mohammed-Hamed/online-retail-cancellations)
+
+1,067,371 invoice lines of a UK online gift shop, too many for one Excel sheet, so they go through Power Query into the Data Model. 3.65% of the sales value was cancelled again. Two orders alone are a third of that, and both were taken back within 16 minutes.
+
+[Workbook](https://github.com/Khaled-Mohammed-Hamed/online-retail-cancellations/blob/main/Online%20Retail%20Cancellations.xlsx) · [Power Query steps](https://github.com/Khaled-Mohammed-Hamed/online-retail-cancellations/blob/main/queries.m) · [DAX measures](https://github.com/Khaled-Mohammed-Hamed/online-retail-cancellations/blob/main/measures.dax)
+
+[![Excel dashboard with sold and cancelled value, months, time to cancellation, products and customers](https://raw.githubusercontent.com/Khaled-Mohammed-Hamed/online-retail-cancellations/main/images/dashboard.png)](https://github.com/Khaled-Mohammed-Hamed/online-retail-cancellations)
+
 ### [IT incident analysis](https://github.com/Khaled-Mohammed-Hamed/it-incident-analysis)
 
 Which support tickets take longest to solve? 24,918 incidents, analysed with pandas. The Critical ones are the slowest, with a median of 3.3 days against 0.9 for Moderate.
