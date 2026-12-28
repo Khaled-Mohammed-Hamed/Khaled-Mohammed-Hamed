@@ -2,7 +2,7 @@
 
 I answer business questions from raw data with SQL, Tableau, Python and Excel. Before that I worked for more than four years in IT support and software testing, so I check the data before I trust a number. I live in the United Arab Emirates.
 
-These are practice projects on public data. Each has its own repository with the code, the results and what the data cannot say.
+These are practice projects on public data. Each has its own repository with the code, the results and what the data cannot say. They are also on one page: [khaled-mohammed-hamed.github.io](https://khaled-mohammed-hamed.github.io/)
 
 ## Projects
 
