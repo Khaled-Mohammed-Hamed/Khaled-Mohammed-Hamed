@@ -6,21 +6,21 @@ These are practice projects on public data. Each has its own repository with the
 
 ## Projects
 
-### [IT incident analysis](https://github.com/Khaled-Mohammmed-Hamed/it-incident-analysis)
+### [IT incident analysis](https://github.com/Khaled-Mohammed-Hamed/it-incident-analysis)
 
 Which support tickets take longest to solve? 24,918 incidents, analysed with pandas. The Critical ones are the slowest, with a median of 3.3 days against 0.9 for Moderate.
 
-[Dashboard on Tableau Public](https://public.tableau.com/app/profile/khaled.hamed3036/viz/ITIncidentDashboardandStory/Incidentdashboard) · [Notebooks](https://github.com/Khaled-Mohammmed-Hamed/it-incident-analysis/tree/main/notebooks) · [One-page memo](https://github.com/Khaled-Mohammmed-Hamed/it-incident-analysis/blob/main/report/memo.md)
+[Dashboard on Tableau Public](https://public.tableau.com/app/profile/khaled.hamed3036/viz/ITIncidentDashboardandStory/Incidentdashboard) · [Notebooks](https://github.com/Khaled-Mohammed-Hamed/it-incident-analysis/tree/main/notebooks) · [One-page memo](https://github.com/Khaled-Mohammed-Hamed/it-incident-analysis/blob/main/report/memo.md)
 
-[![IT incident dashboard with the median days to solve for each priority](https://raw.githubusercontent.com/Khaled-Mohammmed-Hamed/it-incident-analysis/main/images/dashboard.png)](https://github.com/Khaled-Mohammmed-Hamed/it-incident-analysis)
+[![IT incident dashboard with the median days to solve for each priority](https://raw.githubusercontent.com/Khaled-Mohammed-Hamed/it-incident-analysis/main/images/dashboard.png)](https://github.com/Khaled-Mohammed-Hamed/it-incident-analysis)
 
-### [Olist e-commerce: orders, delivery and reviews](https://github.com/Khaled-Mohammmed-Hamed/olist-ecommerce-sql)
+### [Olist e-commerce: orders, delivery and reviews](https://github.com/Khaled-Mohammed-Hamed/olist-ecommerce-sql)
 
 Five business questions on 99,441 orders from a Brazilian marketplace, answered in PostgreSQL. Late orders average 2.26 stars and on-time orders 4.28.
 
-[Dashboard on Tableau Public](https://public.tableau.com/app/profile/khaled.hamed3036/viz/OlistSalesandDeliveryDashboard_17982064741140/OlistDashboard) · [SQL files](https://github.com/Khaled-Mohammmed-Hamed/olist-ecommerce-sql/tree/main/sql)
+[Dashboard on Tableau Public](https://public.tableau.com/app/profile/khaled.hamed3036/viz/OlistSalesandDeliveryDashboard_17982064741140/OlistDashboard) · [SQL files](https://github.com/Khaled-Mohammed-Hamed/olist-ecommerce-sql/tree/main/sql)
 
-[![Olist dashboard with revenue, orders, late delivery rate and delivery days](https://raw.githubusercontent.com/Khaled-Mohammmed-Hamed/olist-ecommerce-sql/main/images/dashboard.png)](https://github.com/Khaled-Mohammmed-Hamed/olist-ecommerce-sql)
+[![Olist dashboard with revenue, orders, late delivery rate and delivery days](https://raw.githubusercontent.com/Khaled-Mohammed-Hamed/olist-ecommerce-sql/main/images/dashboard.png)](https://github.com/Khaled-Mohammed-Hamed/olist-ecommerce-sql)
 
 ## Tools
 
